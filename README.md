@@ -1,6 +1,8 @@
-https://crop-talent-compass.vercel.app/
-
 # Talent Compass
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Launch_Talent_Compass-059669?style=for-the-badge&logo=vercel)](https://crop-talent-compass.vercel.app)
+
+**Live App:** [https://crop-talent-compass.vercel.app](https://crop-talent-compass.vercel.app)  
+*100% local in-browser prototype (zero backend, zero external PII stored). Built by Johnny Scott, a 2024–2025 CROP Sales alumnus now working in B2B software sales.*
 
 An independent alumni portfolio prototype inspired by Creating Restorative Opportunities & Programs (CROP). It is not an official CROP tool or an eligibility, hiring, or job-clearance decision maker. Use only fictional profiles and contact details. The app separates Sales and Customer Success into practice areas; this does not imply separate official CROP offerings. Counseling is a staff rehearsal in the prototype, not a live exercise with fellows.
 
