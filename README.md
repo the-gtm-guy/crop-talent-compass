@@ -1,3 +1,5 @@
+https://crop-talent-compass.vercel.app/
+
 # Talent Compass
 
 An independent alumni portfolio prototype inspired by Creating Restorative Opportunities & Programs (CROP). It is not an official CROP tool or an eligibility, hiring, or job-clearance decision maker. Use only fictional profiles and contact details. The app separates Sales and Customer Success into practice areas; this does not imply separate official CROP offerings. Counseling is a staff rehearsal in the prototype, not a live exercise with fellows.
