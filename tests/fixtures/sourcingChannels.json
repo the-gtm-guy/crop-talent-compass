@@ -1,0 +1,446 @@
+[
+  {
+    "id": "cdcr-defy-hustle",
+    "name": "Defy Ventures California (CEO of Your New Life / EIT) & Hustle 2.0",
+    "category": "In-Prison & Pre-Release",
+    "signalTier": "High-Signal Track-Specific",
+    "region": "Statewide",
+    "bestForTracks": [
+      "Software Sales",
+      "Customer Success"
+    ],
+    "gatekeeperTitle": "Defy Ventures Regional Program Manager (NorCal / SoCal) & Hustle 2.0 CDCR Facility Coordinator (via Institution CRM)",
+    "whyItWorks": "Program projects may give people examples of using feedback, solving problems or following through.",
+    "tacticalApproach": "If CROP staff want to coordinate, start with the institution’s Community Resources Manager and the program sponsor. CROP already runs Quest in CDCR facilities; confirm any shared activity separately.",
+    "cadence": "Timing agreed by staff and partner; no standing commitment is assumed."
+  },
+  {
+    "id": "cdcr-toastmasters-iag",
+    "name": "CDCR Toastmasters (Gavel Clubs) & Inmate Activity Group (IAG / ILTAG) Executive Councils",
+    "category": "In-Prison & Pre-Release",
+    "signalTier": "High-Signal Track-Specific",
+    "region": "Statewide",
+    "bestForTracks": [
+      "Software Sales",
+      "Customer Success",
+      "Counseling & Peer Support"
+    ],
+    "gatekeeperTitle": "Institution Community Resources Manager (CRM) & Staff Sponsor for Gavel Clubs / IAG Executive Councils",
+    "whyItWorks": "Speech and meeting projects can provide examples of listening, planning and feedback.",
+    "tacticalApproach": "Ask the institution’s Community Resources Manager if sponsors can share approved program information. Do not ask for officer or participant lists.",
+    "cadence": "Timing agreed by staff and partner; no standing commitment is assumed."
+  },
+  {
+    "id": "cdcr-the-last-mile",
+    "name": "The Last Mile (Web Dev, PATH Sales/PM & Audio-Video Labs) & CALCTRA Code.7370",
+    "category": "In-Prison & Pre-Release",
+    "signalTier": "High-Signal Track-Specific",
+    "region": "Statewide",
+    "bestForTracks": [
+      "Customer Success",
+      "Software Sales"
+    ],
+    "gatekeeperTitle": "The Last Mile Reentry & Academic Success Manager & CALCTRA Code.7370 Classroom Instructor",
+    "whyItWorks": "Class projects may give students examples of explaining a technical task or working through a problem.",
+    "tacticalApproach": "Through the approved program contact, offer Ready 4 Life information for anyone who asks about it.",
+    "cadence": "Timing agreed by staff and partner; no standing commitment is assumed."
+  },
+  {
+    "id": "sqrc-news-media-guilds",
+    "name": "San Quentin News, ForwardThis & SQRC Facility Media Guilds",
+    "category": "In-Prison & Pre-Release",
+    "signalTier": "High-Signal Track-Specific",
+    "region": "Bay Area",
+    "bestForTracks": [
+      "Customer Success",
+      "Software Sales"
+    ],
+    "gatekeeperTitle": "San Quentin Rehabilitation Center Media Center Coordinator, ForwardThis Senior Producer & Journalism Guild Advisor",
+    "whyItWorks": "Media projects can illustrate meeting a deadline and getting a report right.",
+    "tacticalApproach": "Confirm any information session with CROP and institutional staff; don’t assume a standing visit.",
+    "cadence": "Timing agreed by staff and partner; no standing commitment is assumed."
+  },
+  {
+    "id": "cdcr-omcp-peer-mentors",
+    "name": "Offender Mentor Certification Program (OMCP) & peer programs",
+    "category": "In-Prison & Pre-Release",
+    "signalTier": "High-Signal Track-Specific",
+    "region": "Statewide",
+    "bestForTracks": [
+      "Counseling & Peer Support"
+    ],
+    "gatekeeperTitle": "DRP Correctional Counselor III (CC III) — OMCP / ISUD Coordinator & Contracted CBI Clinical Program Director",
+    "whyItWorks": "Peer work may give someone an example to discuss about listening or getting supervision.",
+    "tacticalApproach": "Share CROP’s approved information through the campus contact. Leave personal and credential details for the person and authorized staff.",
+    "cadence": "Timing agreed by staff and partner; no standing commitment is assumed."
+  },
+  {
+    "id": "cdcr-calctra-calpia-cte",
+    "name": "CALCTRA (formerly CALPIA) Enterprises & CDCR DRP/OCE Career Technical Education (CTE) Shops",
+    "category": "In-Prison & Pre-Release",
+    "signalTier": "High-Signal Track-Specific",
+    "region": "Statewide",
+    "bestForTracks": [
+      "Skilled Trades/Trucking"
+    ],
+    "gatekeeperTitle": "CALCTRA Workforce Development Coordinator (WDC) & CDCR Office of Correctional Education (OCE) Vocational Principal",
+    "whyItWorks": "Shop and class projects can provide examples of measuring, checking or speaking up.",
+    "tacticalApproach": "Ask the approved contact whether they can share program information. Do not ask for work assignments or individual records.",
+    "cadence": "Timing agreed by staff and partner; no standing commitment is assumed."
+  },
+  {
+    "id": "cdcr-fire-camp-leadership",
+    "name": "CDCR / CAL FIRE / LACFD Conservation (Fire) Camp Hand-Crew Leadership",
+    "category": "In-Prison & Pre-Release",
+    "signalTier": "High-Signal Track-Specific",
+    "region": "Statewide",
+    "bestForTracks": [
+      "Skilled Trades/Trucking"
+    ],
+    "gatekeeperTitle": "Conservation Camp Correctional Lieutenant (Camp Commander), Sierra Conservation Center (SCC) Transition Counselor & CAL FIRE / LACFD Crew Captain",
+    "whyItWorks": "Crew work can provide examples of clear communication, teamwork and safe stops.",
+    "tacticalApproach": "Go through the approved camp and CROP contacts. Share information without making a work assignment.",
+    "cadence": "Timing agreed by staff and partner; no standing commitment is assumed."
+  },
+  {
+    "id": "cdcr-mcrp-hubs",
+    "name": "Male Community Reentry Program (MCRP) — Bay Area & Los Angeles/Long Beach Hubs",
+    "category": "In-Prison & Pre-Release",
+    "signalTier": "Pre-Release High-Access",
+    "region": "Statewide",
+    "bestForTracks": [
+      "Software Sales",
+      "Customer Success",
+      "Counseling & Peer Support",
+      "Skilled Trades/Trucking"
+    ],
+    "gatekeeperTitle": "MCRP Program Director & Employment Services Coordinator (Alameda MCRP, HealthRIGHT 360 LA1, Amity Foundation LA2 & GEO Reentry Long Beach LA3)",
+    "whyItWorks": "Community custody programs offer a place for residents to ask about reentry services before release.",
+    "tacticalApproach": "With program and facility approval, host a voluntary information session. No auditions, scores or participant lists.",
+    "cadence": "Timing agreed by staff and partner; no standing commitment is assumed."
+  },
+  {
+    "id": "cdcr-fcrp-acp-cpmp-hubs",
+    "name": "Female Community Reentry Program (FCRP), Alternative Custody Program (ACP) & CPMP Hubs",
+    "category": "In-Prison & Pre-Release",
+    "signalTier": "Pre-Release High-Access",
+    "region": "Statewide",
+    "bestForTracks": [
+      "Software Sales",
+      "Customer Success",
+      "Counseling & Peer Support",
+      "Skilled Trades/Trucking"
+    ],
+    "gatekeeperTitle": "FCRP / CPMP Employment Specialist (Amity LA, LA CADA Santa Fe Springs FCRP/CPMP, WestCare Stockton/San Diego) & CDCR Community Beds Coordinator",
+    "whyItWorks": "People in these programs can learn what Ready 4 Life offers before planning their next step.",
+    "tacticalApproach": "With staff approval, share application materials. Let the person reach out when they choose; no participant-level screening.",
+    "cadence": "Timing agreed by staff and partner; no standing commitment is assumed."
+  },
+  {
+    "id": "cdcr-crm-drp-transition-coordinators",
+    "name": "CDCR Institution Community Resources Managers (CRMs) & DRP In-Prison Transition Coordinators",
+    "category": "In-Prison & Pre-Release",
+    "signalTier": "High-Volume Broad Intake",
+    "region": "Statewide",
+    "bestForTracks": [
+      "Software Sales",
+      "Customer Success",
+      "Counseling & Peer Support",
+      "Skilled Trades/Trucking"
+    ],
+    "gatekeeperTitle": "Institution Community Resources Manager (CRM), DRP In-Prison Transition Coordinator & OCE 80-Hour Transitions Teacher",
+    "whyItWorks": "Transition teams can make official program information easier for more people to find.",
+    "tacticalApproach": "Ask the institution’s Community Resources Manager about approved ways to share CROP’s resources. No release lists or scoring.",
+    "cadence": "Timing agreed by staff and partner; no standing commitment is assumed."
+  },
+  {
+    "id": "dapo-parole-units-pact",
+    "name": "CDCR Division of Adult Parole Operations (DAPO) Parole Units & PACT Orientations",
+    "category": "Supervision, Housing & Campus",
+    "signalTier": "High-Volume Broad Intake",
+    "region": "Statewide",
+    "bestForTracks": [
+      "Skilled Trades/Trucking",
+      "Counseling & Peer Support",
+      "Customer Success",
+      "Software Sales"
+    ],
+    "gatekeeperTitle": "DAPO Community Reentry Unit (CRU) Parole Agent III & Parole Agent II Specialist (PACT Coordinator)",
+    "whyItWorks": "Orientation can connect people to program information they might not otherwise see.",
+    "tacticalApproach": "Ask the coordinator whether CROP materials can be shared and give participants the option to contact Admissions privately.",
+    "cadence": "Timing agreed by staff and partner; no standing commitment is assumed."
+  },
+  {
+    "id": "cdcr-drc-stop-providers",
+    "name": "CDCR Day Reporting Centers (DRCs) & STOP Prime Contractors",
+    "category": "Supervision, Housing & Campus",
+    "signalTier": "High-Volume Broad Intake",
+    "region": "Statewide",
+    "bestForTracks": [
+      "Skilled Trades/Trucking",
+      "Counseling & Peer Support",
+      "Customer Success",
+      "Software Sales"
+    ],
+    "gatekeeperTitle": "DRC Vocational & Educational Manager (Center Point Oakland & GEO Reentry LA/Contra Costa) & STOP Placement Coordinator (Amity Area 5 / GEO Area 2)",
+    "whyItWorks": "Day reporting and reentry support staff can offer a voluntary introduction to the program.",
+    "tacticalApproach": "Share the Admissions contact using an approved route. No attendance or supervision details go in the prototype.",
+    "cadence": "Timing agreed by staff and partner; no standing commitment is assumed."
+  },
+  {
+    "id": "alameda-sf-probation-core-casc",
+    "name": "Bay Area County Probation (PRCS) Reentry Hubs (Alameda CORE & SF Adult Probation CASC)",
+    "category": "Supervision, Housing & Campus",
+    "signalTier": "High-Volume Broad Intake",
+    "region": "Bay Area",
+    "bestForTracks": [
+      "Skilled Trades/Trucking",
+      "Counseling & Peer Support",
+      "Customer Success",
+      "Software Sales"
+    ],
+    "gatekeeperTitle": "Reentry Services Coordinator & Career Navigation Lead (Alameda ACPD CORE via Rubicon Programs & SF Adult Probation CASC)",
+    "whyItWorks": "Local reentry services may already be discussing work and training plans with people interested in support.",
+    "tacticalApproach": "Ask which materials staff want and share the official application information with anyone interested.",
+    "cadence": "Timing agreed by staff and partner; no standing commitment is assumed."
+  },
+  {
+    "id": "la-probation-jcod-doors",
+    "name": "LA County Probation (PRCS) & JCOD D.O.O.R.S. (South LA & Virtual Long Beach Hubs)",
+    "category": "Supervision, Housing & Campus",
+    "signalTier": "High-Volume Broad Intake",
+    "region": "Los Angeles",
+    "bestForTracks": [
+      "Skilled Trades/Trucking",
+      "Counseling & Peer Support",
+      "Customer Success",
+      "Software Sales"
+    ],
+    "gatekeeperTitle": "LA County JCOD D.O.O.R.S. Referral Navigation Lead (South LA & Virtual Long Beach) & Probation Adult Reentry Coordinator",
+    "whyItWorks": "The centers can help people learn about education and employment support.",
+    "tacticalApproach": "Route questions to CROP Admissions. Verify the current Southern California schedule and housing rules with CROP.",
+    "cadence": "Timing agreed by staff and partner; no standing commitment is assumed."
+  },
+  {
+    "id": "ajcc-reentry-p2e-specialists",
+    "name": "America's Job Center of California (AJCC) Reentry & Prison2Employment (P2E) Specialists",
+    "category": "Supervision, Housing & Campus",
+    "signalTier": "High-Volume Broad Intake",
+    "region": "Statewide",
+    "bestForTracks": [
+      "Skilled Trades/Trucking",
+      "Customer Success",
+      "Counseling & Peer Support",
+      "Software Sales"
+    ],
+    "gatekeeperTitle": "AJCC Prison2Employment (P2E) / INVEST Career Navigator (West Oakland PIC AJCC, LA County DEO INVEST & Long Beach WIN Adult Career Center)",
+    "whyItWorks": "Career centers can share training information with job seekers who want to explore it.",
+    "tacticalApproach": "Offer an approved program summary. Share only with consent; employers and partners do not decide track readiness.",
+    "cadence": "Timing agreed by staff and partner; no standing commitment is assumed."
+  },
+  {
+    "id": "ltorr-returning-home-well-housing",
+    "name": "Long-Term Offender Reentry Recovery (LTORR) & Returning Home Well Transitional Housing",
+    "category": "Supervision, Housing & Campus",
+    "signalTier": "High-Volume Broad Intake",
+    "region": "Statewide",
+    "bestForTracks": [
+      "Counseling & Peer Support",
+      "Skilled Trades/Trucking",
+      "Customer Success",
+      "Software Sales"
+    ],
+    "gatekeeperTitle": "LTORR Program Director & Transitional Housing Case Management Supervisor (Amity Returning Home Well, VOA LA, HealthRIGHT 360 & Men of Valor Academy)",
+    "whyItWorks": "Housing staff can share program information with residents who want to learn about work and training.",
+    "tacticalApproach": "Use an information session if site staff agree. Do not review a housing roster or promise program housing.",
+    "cadence": "Timing agreed by staff and partner; no standing commitment is assumed."
+  },
+  {
+    "id": "sf-alameda-reentry-councils",
+    "name": "San Francisco Reentry Council & Alameda County Reentry Network (CAB)",
+    "category": "Supervision, Housing & Campus",
+    "signalTier": "High-Volume Broad Intake",
+    "region": "Bay Area",
+    "bestForTracks": [
+      "Counseling & Peer Support",
+      "Skilled Trades/Trucking",
+      "Customer Success",
+      "Software Sales"
+    ],
+    "gatekeeperTitle": "SF Reentry Council Direct Action Subcommittee Chair & Alameda County CCP Programs & Services Workgroup / CAB Coordinator",
+    "whyItWorks": "Local reentry convenings can make program information easier to share.",
+    "tacticalApproach": "Ask about the approved way to share CROP materials rather than assuming a standing seat or schedule.",
+    "cadence": "Timing agreed by staff and partner; no standing commitment is assumed."
+  },
+  {
+    "id": "la-regional-reentry-partnership",
+    "name": "Los Angeles Regional Reentry Partnership (LARRP)",
+    "category": "Supervision, Housing & Campus",
+    "signalTier": "High-Volume Broad Intake",
+    "region": "Los Angeles",
+    "bestForTracks": [
+      "Counseling & Peer Support",
+      "Skilled Trades/Trucking",
+      "Customer Success",
+      "Software Sales"
+    ],
+    "gatekeeperTitle": "LARRP Employment Committee & Education Committee Co-Chairs",
+    "whyItWorks": "Community partners can share current Ready 4 Life information and update each other on services.",
+    "tacticalApproach": "Confirm CROP participation and the relevant contact before arranging any joint activity.",
+    "cadence": "Timing agreed by staff and partner; no standing commitment is assumed."
+  },
+  {
+    "id": "ccc-rising-scholars-network",
+    "name": "California Community Colleges Rising Scholars Network (Laney, Merritt, DVC, CSM, LACC, ELAC & LBCC)",
+    "category": "Supervision, Housing & Campus",
+    "signalTier": "High-Signal Track-Specific",
+    "region": "Statewide",
+    "bestForTracks": [
+      "Software Sales",
+      "Customer Success",
+      "Counseling & Peer Support"
+    ],
+    "gatekeeperTitle": "Rising Scholars Program Coordinator & Dedicated Counselor (Laney ROC, Merritt Street Scholars, DVC Scholars for Justice, CSM Project Change, LBCC Justice Scholars, LACC & ELAC)",
+    "whyItWorks": "School and club projects can provide examples of teaching, keeping deadlines and applying feedback.",
+    "tacticalApproach": "Offer information during approved office hours if asked. No transcripts, ranks or student lists.",
+    "cadence": "Timing agreed by staff and partner; no standing commitment is assumed."
+  },
+  {
+    "id": "underground-scholars-project-rebound",
+    "name": "UC Berkeley & UCLA Underground Scholars + SF State & Cal State LA Project Rebound",
+    "category": "Supervision, Housing & Campus",
+    "signalTier": "High-Signal Track-Specific",
+    "region": "Statewide",
+    "bestForTracks": [
+      "Software Sales",
+      "Customer Success",
+      "Counseling & Peer Support"
+    ],
+    "gatekeeperTitle": "Career Readiness Coordinator & Campus Program Director (UC Berkeley & UCLA Underground Scholars; SF State & Cal State LA Project Rebound)",
+    "whyItWorks": "Students may be exploring how projects and campus leadership connect to work.",
+    "tacticalApproach": "Let students opt in to current CROP information; confirm schedules with Admissions rather than promising pay or a track.",
+    "cadence": "Timing agreed by staff and partner; no standing commitment is assumed."
+  },
+  {
+    "id": "anti-recidivism-coalition-arc",
+    "name": "Anti-Recidivism Coalition (ARC) — Los Angeles Hope & Redemption Center & NorCal Hubs",
+    "category": "Supervision, Housing & Campus",
+    "signalTier": "High-Signal Track-Specific",
+    "region": "Los Angeles",
+    "bestForTracks": [
+      "Skilled Trades/Trucking",
+      "Counseling & Peer Support",
+      "Software Sales",
+      "Customer Success"
+    ],
+    "gatekeeperTitle": "ARC Director of Workforce & Education and Director of Member Services / Lead Life Coaches (Echo Park Hope & Redemption Center & NorCal Hub)",
+    "whyItWorks": "Coaches can share program options with members who ask about career exploration.",
+    "tacticalApproach": "Confirm any joint information session with both teams. An introduction does not change Admissions’ process.",
+    "cadence": "Timing agreed by staff and partner; no standing commitment is assumed."
+  },
+  {
+    "id": "commission-wireless-auto-retail",
+    "name": "Commission Wireless Retailers, Independent Auto Lots & Street-Team Sales",
+    "category": "Community Workforce & Alumni",
+    "signalTier": "High-Signal Track-Specific",
+    "region": "Statewide",
+    "bestForTracks": [
+      "Software Sales",
+      "Customer Success"
+    ],
+    "gatekeeperTitle": "Multi-Store Wireless Authorized Dealer District Manager (Metro / Boost / Cricket), Auto Lot GSM & CROP Sales Alumni Connectors",
+    "whyItWorks": "Some people in customer-facing work want to explore their experience asking questions and following up.",
+    "tacticalApproach": "Share the program with anyone interested, with permission. Do not promise pay or treat a commission role as a placement.",
+    "cadence": "Timing agreed by staff and partner; no standing commitment is assumed."
+  },
+  {
+    "id": "d2d-solar-roofing-canvassing",
+    "name": "Door-to-Door Solar, Roofing & Home-Services Canvassing Crews",
+    "category": "Community Workforce & Alumni",
+    "signalTier": "High-Signal Track-Specific",
+    "region": "Statewide",
+    "bestForTracks": [
+      "Software Sales",
+      "Skilled Trades/Trucking"
+    ],
+    "gatekeeperTitle": "Regional Field Canvassing Crew Lead & Former D2D Setters in CROP / Reentry Alumni Networks",
+    "whyItWorks": "Some people have experience listening under pressure and ending conversations respectfully.",
+    "tacticalApproach": "Make program information available to anyone who wants it. Evaluate practice through the same task after Admissions.",
+    "cadence": "Timing agreed by staff and partner; no standing commitment is assumed."
+  },
+  {
+    "id": "bpo-call-centers-dispatch",
+    "name": "BPO Call Centers, Collections & 24/7 Towing/Logistics Dispatch Desks",
+    "category": "Community Workforce & Alumni",
+    "signalTier": "High-Signal Track-Specific",
+    "region": "Statewide",
+    "bestForTracks": [
+      "Customer Success",
+      "Software Sales"
+    ],
+    "gatekeeperTitle": "Towing / Drayage / Medical-Transport Dispatch Supervisor, BPO Team Lead & AJCC Retention Specialist",
+    "whyItWorks": "Support and dispatch tasks can provide examples of collecting facts, setting priorities and handing off a case.",
+    "tacticalApproach": "Share application information, not call records or lists of staff.",
+    "cadence": "Timing agreed by staff and partner; no standing commitment is assumed."
+  },
+  {
+    "id": "fair-chance-hospitality-teams",
+    "name": "High-Volume Fair-Chance Restaurant, Banquet & Culinary Social-Enterprise Teams",
+    "category": "Community Workforce & Alumni",
+    "signalTier": "High-Signal Track-Specific",
+    "region": "Statewide",
+    "bestForTracks": [
+      "Customer Success",
+      "Software Sales"
+    ],
+    "gatekeeperTitle": "Culinary Social-Enterprise Advancement Lead (e.g., Homeboy / Fair-Chance Culinary Networks) & Fair-Chance Restaurant Group GM",
+    "whyItWorks": "Hospitality teams may know people who want to explore how serving guests and working on a crew transfer to other roles.",
+    "tacticalApproach": "Share official information with staff who ask. Do not use manager endorsements as a requirement.",
+    "cadence": "Timing agreed by staff and partner; no standing commitment is assumed."
+  },
+  {
+    "id": "sober-living-house-managers",
+    "name": "Sober-Living House Managers & Recovery Residence Leads (Sober Living Network & CCAPP SLEs)",
+    "category": "Community Workforce & Alumni",
+    "signalTier": "High-Signal Track-Specific",
+    "region": "Statewide",
+    "bestForTracks": [
+      "Counseling & Peer Support"
+    ],
+    "gatekeeperTitle": "Sober Living Network (SLN) County Coalition Chairs (LA / Long Beach Harbor) & CCAPP East Bay Sober Living Environment (SLE) Operators",
+    "whyItWorks": "Residents and staff may ask about careers that involve supporting others.",
+    "tacticalApproach": "Share program information only. Do not ask about anyone’s recovery, treatment, housing record or personal story.",
+    "cadence": "Timing agreed by staff and partner; no standing commitment is assumed."
+  },
+  {
+    "id": "warehouse-yard-hostlers-local-fleets",
+    "name": "Warehouse Dock Leads, Private-Lot Yard Hostlers & Non-CDL Local Delivery Fleets",
+    "category": "Community Workforce & Alumni",
+    "signalTier": "High-Signal Track-Specific",
+    "region": "Statewide",
+    "bestForTracks": [
+      "Skilled Trades/Trucking"
+    ],
+    "gatekeeperTitle": "Fair-Chance 3PL Yard Operations Supervisor, Industrial Staffing Lead & Port of Oakland / Long Beach-Carson Workforce Connectors",
+    "whyItWorks": "Warehouse and yard experience can prompt examples of safe stops and clear handoffs.",
+    "tacticalApproach": "Offer the same information to anyone interested. Verify employer-specific licensing or work requirements with staff later.",
+    "cadence": "Timing agreed by staff and partner; no standing commitment is assumed."
+  },
+  {
+    "id": "crop-alumni-referral-loop",
+    "name": "Ready 4 Life alumni · share program information",
+    "category": "Community Workforce & Alumni",
+    "signalTier": "High-Signal Track-Specific",
+    "region": "Statewide",
+    "bestForTracks": [
+      "Software Sales",
+      "Customer Success",
+      "Counseling & Peer Support",
+      "Skilled Trades/Trucking"
+    ],
+    "gatekeeperTitle": "CROP’s alumni program contact (confirm with staff)",
+    "whyItWorks": "Alumni know the program firsthand and can share what it was like, if they opt in.",
+    "tacticalApproach": "Give interested people the Admissions contact and let them apply for themselves. No nomination, ranking, track assignment or faster review.",
+    "cadence": "Timing agreed by staff and partner; no standing commitment is assumed."
+  }
+]
